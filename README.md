@@ -6,6 +6,7 @@ Using 48 months (April 2022–March 2026) of national 2011–12-base wholesale p
 
 ## Read and reproduce
 
+- [Budget-mix sensitivity extension](basket-weight-sensitivity/README.md): exact bounds under uncertain material shares, independently verified using 45,756 feasible vertices.
 - [Working paper (PDF)](paper/india-construction-material-escalation.pdf) and [text](paper/PAPER.md)
 - [Analysis protocol](PROTOCOL.md)
 - [Numerical inputs and source trace](data/observations_all_vintages.csv)

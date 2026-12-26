@@ -1,0 +1,15 @@
+test_clipped (test_sensitivity.BoundsTests.test_clipped) ... ok
+test_exact_known (test_sensitivity.BoundsTests.test_exact_known) ... ok
+test_invalid (test_sensitivity.BoundsTests.test_invalid) ... ok
+test_sign (test_sensitivity.BoundsTests.test_sign) ... ok
+test_ties (test_sensitivity.BoundsTests.test_ties) ... ok
+test_vertices (test_sensitivity.BoundsTests.test_vertices) ... ok
+test_zero_radius (test_sensitivity.BoundsTests.test_zero_radius) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.014s
+
+OK
+324 exact window/profile/radius bounds; 9 summaries
+Independent vertex oracle: 45756 feasible vertex evaluations; 324 exact min/max pairs, 324 original-weight checks and 9 summaries agree.
+Fresh replay byte-identical.
