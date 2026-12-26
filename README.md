@@ -7,6 +7,7 @@ Using 48 months (April 2022–March 2026) of national 2011–12-base wholesale p
 ## Read and reproduce
 
 - [Zenodo working-paper DOI: 10.5281/zenodo.25666535](https://doi.org/10.5281/zenodo.25666535) · [Publication landing page](https://iiankitsingh.github.io/research/india-construction-material-escalation/)
+- [Observed-vintage revision sensitivity](revision-risk-audit/README.md): 369 cell revisions, 225 basket windows, 14 headline-gap sign reversals.
 - [Historical vintage-constrained forecast backtest](vintage-forecast-backtest/README.md): 1,050 exact predictions; simple persistence led at three and six months, headline momentum at one month.
 - [Budget-mix sensitivity extension](basket-weight-sensitivity/README.md): exact bounds under uncertain material shares, independently verified using 45,756 feasible vertices.
 - [Working paper (PDF)](paper/india-construction-material-escalation.pdf) and [text](paper/PAPER.md)

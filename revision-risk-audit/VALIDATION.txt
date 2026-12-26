@@ -1,0 +1,4 @@
+Python 3.12.16, standard library only; frozen parent source SHA-256 caf883fd7ff7d593b19de75f6da50dc8784f63efb0eba93d229a330b43babd94.
+Independent audit: 432 endpoints, 369 cell revisions, 225 window revisions matched.
+6 unit controls passed; second generated results directory byte-identical (diff -r clean).
+No extra data or network calls during computation. No claim of peer review or full release history.
