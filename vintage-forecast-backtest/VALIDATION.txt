@@ -1,0 +1,15 @@
+test_constant (test_backtest.ForecastTests.test_constant) ... ok
+test_exact_trend_controls (test_backtest.ForecastTests.test_exact_trend_controls) ... ok
+test_final_priority (test_backtest.ForecastTests.test_final_priority) ... ok
+test_newest_available (test_backtest.ForecastTests.test_newest_available) ... ok
+test_rate (test_backtest.ForecastTests.test_rate) ... ok
+test_shift (test_backtest.ForecastTests.test_shift) ... ok
+test_weight (test_backtest.ForecastTests.test_weight) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.001s
+
+OK
+1050 predictions; 2240 vintage-qualified input references; 29 excluded origin-horizon pairs
+Independent audit: 1050 exact forecasts/targets/errors, 2240 vintage references, 29 exclusions, 60 metric rows match.
+All four CSVs reproduced byte-for-byte.
