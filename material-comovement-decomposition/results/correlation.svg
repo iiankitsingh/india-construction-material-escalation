@@ -1,0 +1,295 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 485" font-family="sans-serif">
+<rect width="1000" height="485" fill="white"/>
+<text x="500" y="30" text-anchor="middle" font-size="21" font-weight="bold">Indian WPI material price proxies: historical co-movement</text>
+<text x="500" y="52" text-anchor="middle" font-size="13">Apr 2022–Mar 2026, fixed aligned windows; correlation is descriptive and not a forecast.</text>
+<text x="268" y="80" text-anchor="middle" font-size="15" font-weight="bold">1-month, 47 windows</text>
+<text x="95" y="125.0" font-size="12" text-anchor="end">Cement</text>
+<text transform="translate(121.0,444) rotate(40)" font-size="11">Cement</text>
+<rect x="100" y="100" width="42" height="42" fill="#265aa0"/>
+<text x="121.0" y="125.0" fill="white" font-size="11" text-anchor="middle">1.00</text>
+<rect x="142" y="100" width="42" height="42" fill="#fefdfd"/>
+<text x="163.0" y="125.0" fill="#111" font-size="11" text-anchor="middle">-0.01</text>
+<rect x="184" y="100" width="42" height="42" fill="#dfe6f1"/>
+<text x="205.0" y="125.0" fill="#111" font-size="11" text-anchor="middle">0.15</text>
+<rect x="226" y="100" width="42" height="42" fill="#dfe6f1"/>
+<text x="247.0" y="125.0" fill="#111" font-size="11" text-anchor="middle">0.15</text>
+<rect x="268" y="100" width="42" height="42" fill="#e7bdbd"/>
+<text x="289.0" y="125.0" fill="#111" font-size="11" text-anchor="middle">-0.33</text>
+<rect x="310" y="100" width="42" height="42" fill="#dee6f0"/>
+<text x="331.0" y="125.0" fill="#111" font-size="11" text-anchor="middle">0.15</text>
+<rect x="352" y="100" width="42" height="42" fill="#e3eaf2"/>
+<text x="373.0" y="125.0" fill="#111" font-size="11" text-anchor="middle">0.13</text>
+<rect x="394" y="100" width="42" height="42" fill="#e6ecf4"/>
+<text x="415.0" y="125.0" fill="#111" font-size="11" text-anchor="middle">0.11</text>
+<text x="95" y="167.0" font-size="12" text-anchor="end">Steel</text>
+<text transform="translate(163.0,444) rotate(40)" font-size="11">Steel</text>
+<rect x="100" y="142" width="42" height="42" fill="#fefdfd"/>
+<text x="121.0" y="167.0" fill="#111" font-size="11" text-anchor="middle">-0.01</text>
+<rect x="142" y="142" width="42" height="42" fill="#265aa0"/>
+<text x="163.0" y="167.0" fill="white" font-size="11" text-anchor="middle">1.00</text>
+<rect x="184" y="142" width="42" height="42" fill="#f0f3f8"/>
+<text x="205.0" y="167.0" fill="#111" font-size="11" text-anchor="middle">0.07</text>
+<rect x="226" y="142" width="42" height="42" fill="#f2dbdb"/>
+<text x="247.0" y="167.0" fill="#111" font-size="11" text-anchor="middle">-0.18</text>
+<rect x="268" y="142" width="42" height="42" fill="#dbe4ef"/>
+<text x="289.0" y="167.0" fill="#111" font-size="11" text-anchor="middle">0.16</text>
+<rect x="310" y="142" width="42" height="42" fill="#f4e1e1"/>
+<text x="331.0" y="167.0" fill="#111" font-size="11" text-anchor="middle">-0.15</text>
+<rect x="352" y="142" width="42" height="42" fill="#eef2f7"/>
+<text x="373.0" y="167.0" fill="#111" font-size="11" text-anchor="middle">0.08</text>
+<rect x="394" y="142" width="42" height="42" fill="#ebf0f6"/>
+<text x="415.0" y="167.0" fill="#111" font-size="11" text-anchor="middle">0.09</text>
+<text x="95" y="209.0" font-size="12" text-anchor="end">Clay</text>
+<text transform="translate(205.0,444) rotate(40)" font-size="11">Clay</text>
+<rect x="100" y="184" width="42" height="42" fill="#dfe6f1"/>
+<text x="121.0" y="209.0" fill="#111" font-size="11" text-anchor="middle">0.15</text>
+<rect x="142" y="184" width="42" height="42" fill="#f0f3f8"/>
+<text x="163.0" y="209.0" fill="#111" font-size="11" text-anchor="middle">0.07</text>
+<rect x="184" y="184" width="42" height="42" fill="#265aa0"/>
+<text x="205.0" y="209.0" fill="white" font-size="11" text-anchor="middle">1.00</text>
+<rect x="226" y="184" width="42" height="42" fill="#f5f7fa"/>
+<text x="247.0" y="209.0" fill="#111" font-size="11" text-anchor="middle">0.04</text>
+<rect x="268" y="184" width="42" height="42" fill="#f8f9fc"/>
+<text x="289.0" y="209.0" fill="#111" font-size="11" text-anchor="middle">0.03</text>
+<rect x="310" y="184" width="42" height="42" fill="#eff3f8"/>
+<text x="331.0" y="209.0" fill="#111" font-size="11" text-anchor="middle">0.07</text>
+<rect x="352" y="184" width="42" height="42" fill="#f6e5e5"/>
+<text x="373.0" y="209.0" fill="#111" font-size="11" text-anchor="middle">-0.13</text>
+<rect x="394" y="184" width="42" height="42" fill="#f9f0f0"/>
+<text x="415.0" y="209.0" fill="#111" font-size="11" text-anchor="middle">-0.07</text>
+<text x="95" y="251.0" font-size="12" text-anchor="end">Glass</text>
+<text transform="translate(247.0,444) rotate(40)" font-size="11">Glass</text>
+<rect x="100" y="226" width="42" height="42" fill="#dfe6f1"/>
+<text x="121.0" y="251.0" fill="#111" font-size="11" text-anchor="middle">0.15</text>
+<rect x="142" y="226" width="42" height="42" fill="#f2dbdb"/>
+<text x="163.0" y="251.0" fill="#111" font-size="11" text-anchor="middle">-0.18</text>
+<rect x="184" y="226" width="42" height="42" fill="#f5f7fa"/>
+<text x="205.0" y="251.0" fill="#111" font-size="11" text-anchor="middle">0.04</text>
+<rect x="226" y="226" width="42" height="42" fill="#265aa0"/>
+<text x="247.0" y="251.0" fill="white" font-size="11" text-anchor="middle">1.00</text>
+<rect x="268" y="226" width="42" height="42" fill="#b4c6de"/>
+<text x="289.0" y="251.0" fill="#111" font-size="11" text-anchor="middle">0.34</text>
+<rect x="310" y="226" width="42" height="42" fill="#dfe6f1"/>
+<text x="331.0" y="251.0" fill="#111" font-size="11" text-anchor="middle">0.15</text>
+<rect x="352" y="226" width="42" height="42" fill="#f6e7e7"/>
+<text x="373.0" y="251.0" fill="#111" font-size="11" text-anchor="middle">-0.12</text>
+<rect x="394" y="226" width="42" height="42" fill="#e3afaf"/>
+<text x="415.0" y="251.0" fill="#111" font-size="11" text-anchor="middle">-0.40</text>
+<text x="95" y="293.0" font-size="12" text-anchor="end">Wood</text>
+<text transform="translate(289.0,444) rotate(40)" font-size="11">Wood</text>
+<rect x="100" y="268" width="42" height="42" fill="#e7bdbd"/>
+<text x="121.0" y="293.0" fill="#111" font-size="11" text-anchor="middle">-0.33</text>
+<rect x="142" y="268" width="42" height="42" fill="#dbe4ef"/>
+<text x="163.0" y="293.0" fill="#111" font-size="11" text-anchor="middle">0.16</text>
+<rect x="184" y="268" width="42" height="42" fill="#f8f9fc"/>
+<text x="205.0" y="293.0" fill="#111" font-size="11" text-anchor="middle">0.03</text>
+<rect x="226" y="268" width="42" height="42" fill="#b4c6de"/>
+<text x="247.0" y="293.0" fill="#111" font-size="11" text-anchor="middle">0.34</text>
+<rect x="268" y="268" width="42" height="42" fill="#265aa0"/>
+<text x="289.0" y="293.0" fill="white" font-size="11" text-anchor="middle">1.00</text>
+<rect x="310" y="268" width="42" height="42" fill="#efd3d3"/>
+<text x="331.0" y="293.0" fill="#111" font-size="11" text-anchor="middle">-0.22</text>
+<rect x="352" y="268" width="42" height="42" fill="#f0d5d5"/>
+<text x="373.0" y="293.0" fill="#111" font-size="11" text-anchor="middle">-0.21</text>
+<rect x="394" y="268" width="42" height="42" fill="#e3b0b0"/>
+<text x="415.0" y="293.0" fill="#111" font-size="11" text-anchor="middle">-0.39</text>
+<text x="95" y="335.0" font-size="12" text-anchor="end">Paints</text>
+<text transform="translate(331.0,444) rotate(40)" font-size="11">Paints</text>
+<rect x="100" y="310" width="42" height="42" fill="#dee6f0"/>
+<text x="121.0" y="335.0" fill="#111" font-size="11" text-anchor="middle">0.15</text>
+<rect x="142" y="310" width="42" height="42" fill="#f4e1e1"/>
+<text x="163.0" y="335.0" fill="#111" font-size="11" text-anchor="middle">-0.15</text>
+<rect x="184" y="310" width="42" height="42" fill="#eff3f8"/>
+<text x="205.0" y="335.0" fill="#111" font-size="11" text-anchor="middle">0.07</text>
+<rect x="226" y="310" width="42" height="42" fill="#dfe6f1"/>
+<text x="247.0" y="335.0" fill="#111" font-size="11" text-anchor="middle">0.15</text>
+<rect x="268" y="310" width="42" height="42" fill="#efd3d3"/>
+<text x="289.0" y="335.0" fill="#111" font-size="11" text-anchor="middle">-0.22</text>
+<rect x="310" y="310" width="42" height="42" fill="#265aa0"/>
+<text x="331.0" y="335.0" fill="white" font-size="11" text-anchor="middle">1.00</text>
+<rect x="352" y="310" width="42" height="42" fill="#fcf7f7"/>
+<text x="373.0" y="335.0" fill="#111" font-size="11" text-anchor="middle">-0.04</text>
+<rect x="394" y="310" width="42" height="42" fill="#ecf0f6"/>
+<text x="415.0" y="335.0" fill="#111" font-size="11" text-anchor="middle">0.09</text>
+<text x="95" y="377.0" font-size="12" text-anchor="end">Concrete</text>
+<text transform="translate(373.0,444) rotate(40)" font-size="11">Concrete</text>
+<rect x="100" y="352" width="42" height="42" fill="#e3eaf2"/>
+<text x="121.0" y="377.0" fill="#111" font-size="11" text-anchor="middle">0.13</text>
+<rect x="142" y="352" width="42" height="42" fill="#eef2f7"/>
+<text x="163.0" y="377.0" fill="#111" font-size="11" text-anchor="middle">0.08</text>
+<rect x="184" y="352" width="42" height="42" fill="#f6e5e5"/>
+<text x="205.0" y="377.0" fill="#111" font-size="11" text-anchor="middle">-0.13</text>
+<rect x="226" y="352" width="42" height="42" fill="#f6e7e7"/>
+<text x="247.0" y="377.0" fill="#111" font-size="11" text-anchor="middle">-0.12</text>
+<rect x="268" y="352" width="42" height="42" fill="#f0d5d5"/>
+<text x="289.0" y="377.0" fill="#111" font-size="11" text-anchor="middle">-0.21</text>
+<rect x="310" y="352" width="42" height="42" fill="#fcf7f7"/>
+<text x="331.0" y="377.0" fill="#111" font-size="11" text-anchor="middle">-0.04</text>
+<rect x="352" y="352" width="42" height="42" fill="#265aa0"/>
+<text x="373.0" y="377.0" fill="white" font-size="11" text-anchor="middle">1.00</text>
+<rect x="394" y="352" width="42" height="42" fill="#cfdaea"/>
+<text x="415.0" y="377.0" fill="#111" font-size="11" text-anchor="middle">0.22</text>
+<text x="95" y="419.0" font-size="12" text-anchor="end">Headline</text>
+<text transform="translate(415.0,444) rotate(40)" font-size="11">Headline</text>
+<rect x="100" y="394" width="42" height="42" fill="#e6ecf4"/>
+<text x="121.0" y="419.0" fill="#111" font-size="11" text-anchor="middle">0.11</text>
+<rect x="142" y="394" width="42" height="42" fill="#ebf0f6"/>
+<text x="163.0" y="419.0" fill="#111" font-size="11" text-anchor="middle">0.09</text>
+<rect x="184" y="394" width="42" height="42" fill="#f9f0f0"/>
+<text x="205.0" y="419.0" fill="#111" font-size="11" text-anchor="middle">-0.07</text>
+<rect x="226" y="394" width="42" height="42" fill="#e3afaf"/>
+<text x="247.0" y="419.0" fill="#111" font-size="11" text-anchor="middle">-0.40</text>
+<rect x="268" y="394" width="42" height="42" fill="#e3b0b0"/>
+<text x="289.0" y="419.0" fill="#111" font-size="11" text-anchor="middle">-0.39</text>
+<rect x="310" y="394" width="42" height="42" fill="#ecf0f6"/>
+<text x="331.0" y="419.0" fill="#111" font-size="11" text-anchor="middle">0.09</text>
+<rect x="352" y="394" width="42" height="42" fill="#cfdaea"/>
+<text x="373.0" y="419.0" fill="#111" font-size="11" text-anchor="middle">0.22</text>
+<rect x="394" y="394" width="42" height="42" fill="#2559a0"/>
+<text x="415.0" y="419.0" fill="white" font-size="11" text-anchor="middle">1.00</text>
+<text x="768" y="80" text-anchor="middle" font-size="15" font-weight="bold">12-month, 36 overlapping windows</text>
+<text x="595" y="125.0" font-size="12" text-anchor="end">Cement</text>
+<text transform="translate(621.0,444) rotate(40)" font-size="11">Cement</text>
+<rect x="600" y="100" width="42" height="42" fill="#265aa0"/>
+<text x="621.0" y="125.0" fill="white" font-size="11" text-anchor="middle">1.00</text>
+<rect x="642" y="100" width="42" height="42" fill="#e3afaf"/>
+<text x="663.0" y="125.0" fill="#111" font-size="11" text-anchor="middle">-0.40</text>
+<rect x="684" y="100" width="42" height="42" fill="#dae3ef"/>
+<text x="705.0" y="125.0" fill="#111" font-size="11" text-anchor="middle">0.17</text>
+<rect x="726" y="100" width="42" height="42" fill="#b2c4dd"/>
+<text x="747.0" y="125.0" fill="#111" font-size="11" text-anchor="middle">0.35</text>
+<rect x="768" y="100" width="42" height="42" fill="#f2dbdb"/>
+<text x="789.0" y="125.0" fill="#111" font-size="11" text-anchor="middle">-0.18</text>
+<rect x="810" y="100" width="42" height="42" fill="#7d9cc6"/>
+<text x="831.0" y="125.0" fill="#111" font-size="11" text-anchor="middle">0.60</text>
+<rect x="852" y="100" width="42" height="42" fill="#e3eaf2"/>
+<text x="873.0" y="125.0" fill="#111" font-size="11" text-anchor="middle">0.13</text>
+<rect x="894" y="100" width="42" height="42" fill="#da9696"/>
+<text x="915.0" y="125.0" fill="#111" font-size="11" text-anchor="middle">-0.52</text>
+<text x="595" y="167.0" font-size="12" text-anchor="end">Steel</text>
+<text transform="translate(663.0,444) rotate(40)" font-size="11">Steel</text>
+<rect x="600" y="142" width="42" height="42" fill="#e3afaf"/>
+<text x="621.0" y="167.0" fill="#111" font-size="11" text-anchor="middle">-0.40</text>
+<rect x="642" y="142" width="42" height="42" fill="#2559a0"/>
+<text x="663.0" y="167.0" fill="white" font-size="11" text-anchor="middle">1.00</text>
+<rect x="684" y="142" width="42" height="42" fill="#acc0da"/>
+<text x="705.0" y="167.0" fill="#111" font-size="11" text-anchor="middle">0.38</text>
+<rect x="726" y="142" width="42" height="42" fill="#d38282"/>
+<text x="747.0" y="167.0" fill="#111" font-size="11" text-anchor="middle">-0.62</text>
+<rect x="768" y="142" width="42" height="42" fill="#f8ecec"/>
+<text x="789.0" y="167.0" fill="#111" font-size="11" text-anchor="middle">-0.09</text>
+<rect x="810" y="142" width="42" height="42" fill="#e2aeae"/>
+<text x="831.0" y="167.0" fill="#111" font-size="11" text-anchor="middle">-0.40</text>
+<rect x="852" y="142" width="42" height="42" fill="#e4b2b2"/>
+<text x="873.0" y="167.0" fill="#111" font-size="11" text-anchor="middle">-0.38</text>
+<rect x="894" y="142" width="42" height="42" fill="#4e79b1"/>
+<text x="915.0" y="167.0" fill="white" font-size="11" text-anchor="middle">0.81</text>
+<text x="595" y="209.0" font-size="12" text-anchor="end">Clay</text>
+<text transform="translate(705.0,444) rotate(40)" font-size="11">Clay</text>
+<rect x="600" y="184" width="42" height="42" fill="#dae3ef"/>
+<text x="621.0" y="209.0" fill="#111" font-size="11" text-anchor="middle">0.17</text>
+<rect x="642" y="184" width="42" height="42" fill="#acc0da"/>
+<text x="663.0" y="209.0" fill="#111" font-size="11" text-anchor="middle">0.38</text>
+<rect x="684" y="184" width="42" height="42" fill="#265aa0"/>
+<text x="705.0" y="209.0" fill="white" font-size="11" text-anchor="middle">1.00</text>
+<rect x="726" y="184" width="42" height="42" fill="#e7bcbc"/>
+<text x="747.0" y="209.0" fill="#111" font-size="11" text-anchor="middle">-0.33</text>
+<rect x="768" y="184" width="42" height="42" fill="#cf7777"/>
+<text x="789.0" y="209.0" fill="white" font-size="11" text-anchor="middle">-0.68</text>
+<rect x="810" y="184" width="42" height="42" fill="#fefefe"/>
+<text x="831.0" y="209.0" fill="#111" font-size="11" text-anchor="middle">0.00</text>
+<rect x="852" y="184" width="42" height="42" fill="#dea2a2"/>
+<text x="873.0" y="209.0" fill="#111" font-size="11" text-anchor="middle">-0.46</text>
+<rect x="894" y="184" width="42" height="42" fill="#d0dbea"/>
+<text x="915.0" y="209.0" fill="#111" font-size="11" text-anchor="middle">0.22</text>
+<text x="595" y="251.0" font-size="12" text-anchor="end">Glass</text>
+<text transform="translate(747.0,444) rotate(40)" font-size="11">Glass</text>
+<rect x="600" y="226" width="42" height="42" fill="#b2c4dd"/>
+<text x="621.0" y="251.0" fill="#111" font-size="11" text-anchor="middle">0.35</text>
+<rect x="642" y="226" width="42" height="42" fill="#d38282"/>
+<text x="663.0" y="251.0" fill="#111" font-size="11" text-anchor="middle">-0.62</text>
+<rect x="684" y="226" width="42" height="42" fill="#e7bcbc"/>
+<text x="705.0" y="251.0" fill="#111" font-size="11" text-anchor="middle">-0.33</text>
+<rect x="726" y="226" width="42" height="42" fill="#265aa0"/>
+<text x="747.0" y="251.0" fill="white" font-size="11" text-anchor="middle">1.00</text>
+<rect x="768" y="226" width="42" height="42" fill="#f7e8e8"/>
+<text x="789.0" y="251.0" fill="#111" font-size="11" text-anchor="middle">-0.11</text>
+<rect x="810" y="226" width="42" height="42" fill="#7d9cc6"/>
+<text x="831.0" y="251.0" fill="#111" font-size="11" text-anchor="middle">0.60</text>
+<rect x="852" y="226" width="42" height="42" fill="#7697c3"/>
+<text x="873.0" y="251.0" fill="#111" font-size="11" text-anchor="middle">0.63</text>
+<rect x="894" y="226" width="42" height="42" fill="#ca6969"/>
+<text x="915.0" y="251.0" fill="white" font-size="11" text-anchor="middle">-0.75</text>
+<text x="595" y="293.0" font-size="12" text-anchor="end">Wood</text>
+<text transform="translate(789.0,444) rotate(40)" font-size="11">Wood</text>
+<rect x="600" y="268" width="42" height="42" fill="#f2dbdb"/>
+<text x="621.0" y="293.0" fill="#111" font-size="11" text-anchor="middle">-0.18</text>
+<rect x="642" y="268" width="42" height="42" fill="#f8ecec"/>
+<text x="663.0" y="293.0" fill="#111" font-size="11" text-anchor="middle">-0.09</text>
+<rect x="684" y="268" width="42" height="42" fill="#cf7777"/>
+<text x="705.0" y="293.0" fill="white" font-size="11" text-anchor="middle">-0.68</text>
+<rect x="726" y="268" width="42" height="42" fill="#f7e8e8"/>
+<text x="747.0" y="293.0" fill="#111" font-size="11" text-anchor="middle">-0.11</text>
+<rect x="768" y="268" width="42" height="42" fill="#265aa0"/>
+<text x="789.0" y="293.0" fill="white" font-size="11" text-anchor="middle">1.00</text>
+<rect x="810" y="268" width="42" height="42" fill="#f0d4d4"/>
+<text x="831.0" y="293.0" fill="#111" font-size="11" text-anchor="middle">-0.21</text>
+<rect x="852" y="268" width="42" height="42" fill="#fafbfd"/>
+<text x="873.0" y="293.0" fill="#111" font-size="11" text-anchor="middle">0.02</text>
+<rect x="894" y="268" width="42" height="42" fill="#fbf5f5"/>
+<text x="915.0" y="293.0" fill="#111" font-size="11" text-anchor="middle">-0.05</text>
+<text x="595" y="335.0" font-size="12" text-anchor="end">Paints</text>
+<text transform="translate(831.0,444) rotate(40)" font-size="11">Paints</text>
+<rect x="600" y="310" width="42" height="42" fill="#7d9cc6"/>
+<text x="621.0" y="335.0" fill="#111" font-size="11" text-anchor="middle">0.60</text>
+<rect x="642" y="310" width="42" height="42" fill="#e2aeae"/>
+<text x="663.0" y="335.0" fill="#111" font-size="11" text-anchor="middle">-0.40</text>
+<rect x="684" y="310" width="42" height="42" fill="#fefefe"/>
+<text x="705.0" y="335.0" fill="#111" font-size="11" text-anchor="middle">0.00</text>
+<rect x="726" y="310" width="42" height="42" fill="#7d9cc6"/>
+<text x="747.0" y="335.0" fill="#111" font-size="11" text-anchor="middle">0.60</text>
+<rect x="768" y="310" width="42" height="42" fill="#f0d4d4"/>
+<text x="789.0" y="335.0" fill="#111" font-size="11" text-anchor="middle">-0.21</text>
+<rect x="810" y="310" width="42" height="42" fill="#265aa0"/>
+<text x="831.0" y="335.0" fill="white" font-size="11" text-anchor="middle">1.00</text>
+<rect x="852" y="310" width="42" height="42" fill="#eaeff5"/>
+<text x="873.0" y="335.0" fill="#111" font-size="11" text-anchor="middle">0.10</text>
+<rect x="894" y="310" width="42" height="42" fill="#e0a6a6"/>
+<text x="915.0" y="335.0" fill="#111" font-size="11" text-anchor="middle">-0.44</text>
+<text x="595" y="377.0" font-size="12" text-anchor="end">Concrete</text>
+<text transform="translate(873.0,444) rotate(40)" font-size="11">Concrete</text>
+<rect x="600" y="352" width="42" height="42" fill="#e3eaf2"/>
+<text x="621.0" y="377.0" fill="#111" font-size="11" text-anchor="middle">0.13</text>
+<rect x="642" y="352" width="42" height="42" fill="#e4b2b2"/>
+<text x="663.0" y="377.0" fill="#111" font-size="11" text-anchor="middle">-0.38</text>
+<rect x="684" y="352" width="42" height="42" fill="#dea2a2"/>
+<text x="705.0" y="377.0" fill="#111" font-size="11" text-anchor="middle">-0.46</text>
+<rect x="726" y="352" width="42" height="42" fill="#7697c3"/>
+<text x="747.0" y="377.0" fill="#111" font-size="11" text-anchor="middle">0.63</text>
+<rect x="768" y="352" width="42" height="42" fill="#fafbfd"/>
+<text x="789.0" y="377.0" fill="#111" font-size="11" text-anchor="middle">0.02</text>
+<rect x="810" y="352" width="42" height="42" fill="#eaeff5"/>
+<text x="831.0" y="377.0" fill="#111" font-size="11" text-anchor="middle">0.10</text>
+<rect x="852" y="352" width="42" height="42" fill="#265aa0"/>
+<text x="873.0" y="377.0" fill="white" font-size="11" text-anchor="middle">1.00</text>
+<rect x="894" y="352" width="42" height="42" fill="#e4b2b2"/>
+<text x="915.0" y="377.0" fill="#111" font-size="11" text-anchor="middle">-0.38</text>
+<text x="595" y="419.0" font-size="12" text-anchor="end">Headline</text>
+<text transform="translate(915.0,444) rotate(40)" font-size="11">Headline</text>
+<rect x="600" y="394" width="42" height="42" fill="#da9696"/>
+<text x="621.0" y="419.0" fill="#111" font-size="11" text-anchor="middle">-0.52</text>
+<rect x="642" y="394" width="42" height="42" fill="#4e79b1"/>
+<text x="663.0" y="419.0" fill="white" font-size="11" text-anchor="middle">0.81</text>
+<rect x="684" y="394" width="42" height="42" fill="#d0dbea"/>
+<text x="705.0" y="419.0" fill="#111" font-size="11" text-anchor="middle">0.22</text>
+<rect x="726" y="394" width="42" height="42" fill="#ca6969"/>
+<text x="747.0" y="419.0" fill="white" font-size="11" text-anchor="middle">-0.75</text>
+<rect x="768" y="394" width="42" height="42" fill="#fbf5f5"/>
+<text x="789.0" y="419.0" fill="#111" font-size="11" text-anchor="middle">-0.05</text>
+<rect x="810" y="394" width="42" height="42" fill="#e0a6a6"/>
+<text x="831.0" y="419.0" fill="#111" font-size="11" text-anchor="middle">-0.44</text>
+<rect x="852" y="394" width="42" height="42" fill="#e4b2b2"/>
+<text x="873.0" y="419.0" fill="#111" font-size="11" text-anchor="middle">-0.38</text>
+<rect x="894" y="394" width="42" height="42" fill="#265aa0"/>
+<text x="915.0" y="419.0" fill="white" font-size="11" text-anchor="middle">1.00</text>
+</svg>

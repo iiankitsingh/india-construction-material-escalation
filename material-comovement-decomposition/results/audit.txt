@@ -1,0 +1,1 @@
+432 selected cells, independent reconstruction of {'return_windows': 129, 'covariance_cells': 256, 'material_sd': 32, 'summaries': 12, 'pairs': 252, 'components': 96}, exact rational agreement; statistics.covariance maximum absolute discrepancy 1.78e-15 pp².

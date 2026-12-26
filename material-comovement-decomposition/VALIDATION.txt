@@ -1,0 +1,1 @@
+CPython 3.12.16 standard library; six tests, 432 source cells, 129 aligned windows, 256 covariance cells, 32 marginal summaries, 12 basket summaries, 252 pair terms, 96 component allocations independently checked; exact rational agreement, max float discrepancy1.78e-15 pp²; all 8 outputs replay identical.
