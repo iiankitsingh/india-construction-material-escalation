@@ -1,0 +1,29 @@
+# Beyond Headline Inflation: Construction-Material Escalation Risk in India
+
+Independent working paper by Ankit Singh, 27 December 2026. Not peer reviewed, not affiliated with a data provider, and not a project estimate or contractual recommendation.
+
+Using 48 months (April 2022–March 2026) of national 2011–12-base wholesale price indices from 34 RBI Bulletins, the study compares 324 overlapping hypothetical material procurement windows with headline WPI. The largest 12-month positive difference is 4.14 percentage points for the finishing-heavy scenario; the largest negative difference is −6.39 points for the structural scenario. Weights are illustrative, not Indian industry averages.
+
+## Read and reproduce
+
+- [Working paper (PDF)](paper/india-construction-material-escalation.pdf) and [text](paper/PAPER.md)
+- [Analysis protocol](PROTOCOL.md)
+- [Numerical inputs and source trace](data/observations_all_vintages.csv)
+- [Scenario results](results/windows.csv), [summary](results/window_summary.csv), [chart](results/material_escalation.png)
+- [Validation record](VALIDATION.txt)
+
+The main calculations and independent rational-arithmetic audit require only Python 3. Run from this directory:
+
+```sh
+python -m unittest -v
+python study.py --out fresh-results
+python audit.py --out fresh-results
+```
+
+The six tests, 432 selected vintage cells, 324 calculations, and nine summaries were independently checked; the supplied numerical results reproduced byte-for-byte.
+
+Optional: install requirements.txt in an isolated Python environment. Run `python fetch_extract.py` to retrieve official bulletin tables and extract numerical inputs. The source pages may change; source hashes are recorded with the extracted observations. Original raw HTML is deliberately not redistributed. This will regenerate the input files, so use a copy. With the retrieved snapshots, `python audit.py --out results --verify-sources` independently checks source cells. Run `python figure.py` to generate the chart and `python render_paper.py` to render the report (requires system DejaVu fonts at the script's specified path).
+
+## Source and limitations
+
+The underlying indices are published by the Office of the Economic Adviser, DPIIT, Ministry of Commerce & Industry, and reproduced in RBI Monthly Bulletin detailed WPI tables. Individual source URLs, codes, headers and SHA-256 hashes accompany the numeric observations. The nine March 2026 values are provisional in the selected vintages. New 2022–23-base WPI is not spliced into the older historical series. The data are national wholesale indicators, not site-specific purchase prices, actual project BOQs or retail housing prices. No original government publication is relicensed. Original software code is available under the [MIT License](LICENSE-CODE). The working paper and third-party source material are not included in the code license; official numerical extracts retain their attribution.

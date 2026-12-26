@@ -1,0 +1,17 @@
+test_equal_change (test_study.TestStudy.test_equal_change) ... ok
+test_months (test_study.TestStudy.test_months) ... ok
+test_no_change (test_study.TestStudy.test_no_change) ... ok
+test_output_lengths (test_study.TestStudy.test_output_lengths) ... ok
+test_rescale (test_study.TestStudy.test_rescale) ... ok
+test_source (test_study.TestStudy.test_source) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.029s
+
+OK
+Selected 432 observations, 9 provisional. 324 windows; 9 scenario/horizon summaries.
+432 selected source cells cross-checked via independent HTML span parser.
+432 vintage selections, 324 horizon calculations and nine aggregate summaries checked independently with exact rational price relatives.
+Selected 432 observations, 9 provisional. 324 windows; 9 scenario/horizon summaries.
+Fresh replay byte-identical; file closure correction only after protocol freeze.
+Mac independent replay: all six tests passed; arithmetic audit and all numerical result CSVs reproduced byte-identically. Optional lxml import moved into source-verification function to keep numerical audit dependency-free.
