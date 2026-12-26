@@ -6,6 +6,7 @@ Using 48 months (April 2022–March 2026) of national 2011–12-base wholesale p
 
 ## Read and reproduce
 
+- [Zenodo working-paper DOI: 10.5281/zenodo.25666535](https://doi.org/10.5281/zenodo.25666535) · [Publication landing page](https://iiankitsingh.github.io/research/india-construction-material-escalation/)
 - [Historical vintage-constrained forecast backtest](vintage-forecast-backtest/README.md): 1,050 exact predictions; simple persistence led at three and six months, headline momentum at one month.
 - [Budget-mix sensitivity extension](basket-weight-sensitivity/README.md): exact bounds under uncertain material shares, independently verified using 45,756 feasible vertices.
 - [Working paper (PDF)](paper/india-construction-material-escalation.pdf) and [text](paper/PAPER.md)
@@ -28,4 +29,4 @@ Optional: install requirements.txt in an isolated Python environment. Run `pytho
 
 ## Source and limitations
 
-The underlying indices are published by the Office of the Economic Adviser, DPIIT, Ministry of Commerce & Industry, and reproduced in RBI Monthly Bulletin detailed WPI tables. Individual source URLs, codes, headers and SHA-256 hashes accompany the numeric observations. The nine March 2026 values are provisional in the selected vintages. New 2022–23-base WPI is not spliced into the older historical series. The data are national wholesale indicators, not site-specific purchase prices, actual project BOQs or retail housing prices. No original government publication is relicensed. Original software code is available under the [MIT License](LICENSE-CODE). The working paper and third-party source material are not included in the code license; official numerical extracts retain their attribution.
+The underlying indices are published by the Office of the Economic Adviser, DPIIT, Ministry of Commerce & Industry, and reproduced in RBI Monthly Bulletin detailed WPI tables. Individual source URLs, codes, headers and SHA-256 hashes accompany the numeric observations. The nine March 2026 values are provisional in the selected vintages. New 2022–23-base WPI is not spliced into the older historical series. The data are national wholesale indicators, not site-specific purchase prices, actual project BOQs or retail housing prices. No original government publication is relicensed. Original software code is available under the [MIT License](LICENSE-CODE). The original working paper is separately licensed under [CC BY 4.0](LICENSE-PAPER.md). Third-party source material and official numerical extracts retain their respective rights and attribution; the MIT license applies only to original software.
