@@ -6,6 +6,8 @@ Using 48 months (April 2022–March 2026) of national 2011–12-base wholesale p
 
 ## Read and reproduce
 
+**One-command offline reproducibility check:** run `python3 -B replay_all.py` from a checkout with Python 3.12 or compatible standard library. It verifies the original frozen manifest (excluding only this living README, as documented in [STRICT-VERIFICATION.md](STRICT-VERIFICATION.md)), verifies all five extension manifests, runs 45 existing study tests and nine runner tests, and recomputes all six numerical studies in temporary directories. It checks 81 manifest entries (including repeated entries across manifests) and 27 regenerated files for exact byte equality. Tested on macOS arm64 with Python 3.12 and 3.15. No downloads, freshly fetched bulletin verification, PDF/PNG regeneration, data redistribution, or DOI changes. Original archived PDF and PNG are verified by checksum, not regenerated.
+
 - [Zenodo working-paper DOI: 10.5281/zenodo.25666535](https://doi.org/10.5281/zenodo.25666535) · [Publication landing page](https://iiankitsingh.github.io/research/india-construction-material-escalation/)
 - [Observed-vintage revision sensitivity](revision-risk-audit/README.md): 369 cell revisions, 225 basket windows, 14 headline-gap sign reversals.
 - [Historical vintage-constrained forecast backtest](vintage-forecast-backtest/README.md): 1,050 exact predictions; simple persistence led at three and six months, headline momentum at one month.
