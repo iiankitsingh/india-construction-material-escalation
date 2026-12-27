@@ -1,0 +1,15 @@
+{
+  "aggregate_cohorts": 9,
+  "archived_endpoint_fields_checked": 972,
+  "months": 48,
+  "prefix_points": 3672,
+  "profiles": 3,
+  "selected_cells": 432,
+  "snapshot_sha256": {
+    "data/observations_all_vintages.csv": "caf883fd7ff7d593b19de75f6da50dc8784f63efb0eba93d229a330b43babd94",
+    "results/indices.csv": "90ae8e95c13e2920ebc4eb8096ecfa43758480706bb3a675cb8b9ce74f821b4c",
+    "results/selected_vintages.csv": "8397cb8caefe88a3b4a7363e5e18a33271c8aba3a40bf863eeaa1262fa5e3209",
+    "results/windows.csv": "6d453452e356ed4bfcdda9de6c4d287da867e98890b4782cd790ae29f8a1898d"
+  },
+  "window_endpoints": 324
+}

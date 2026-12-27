@@ -35,3 +35,7 @@ The underlying indices are published by the Office of the Economic Adviser, DPII
 ## Follow-up: historical material-price co-movement
 
 [Material co-movement covariance decomposition](material-comovement-decomposition/README.md) verifies 129 aligned historical windows, 256 covariance cells, and 252 pair contributions on the pinned official WPI snapshot. Signed off-diagonal variance shares differ between monthly and overlapping annual windows and between eras, illustrating dependence on the sample and horizon. Six tests, independent exact arithmetic audit and Mac replay matched. Illustrative national index baskets only, not a construction quote, engineering specification, financial advice, or forecast.
+
+## Follow-up: within-window index-gap paths
+
+[Intermediate divergence versus endpoint audit](within-window-gap-paths/README.md) evaluates 3,672 cumulative prefixes of all 324 fixed original profile-window cases. In 233 cases an intermediate absolute gap exceeds the terminal magnitude; 215 show an opposite-sign interim gap. All 432 selected vintage cells, 324 original endpoints and nine exact aggregate cohorts independently verified; seven tests and byte-identical cloud replay. Descriptive overlapping historical national-index proxies only, not actual costs, contracts or forecast; original paper and DOI unchanged.
